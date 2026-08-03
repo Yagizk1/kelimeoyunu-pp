@@ -29,6 +29,13 @@ Uygulamamız aşağıdaki güvenilir Google servislerini kullanmaktadır:
 ## 4. Çocukların Gizliliği
 Uygulama 13 yaşın altındaki çocuklardan bilerek kişisel veri toplamaz.
 
-## 5. İletişim
+## 5. Hesap ve Veri Silme Talebi (Account & Data Deletion)
+Kullanıcılar diledikleri zaman hesaplarının ve uygulamada saklanan skor/profil verilerinin silinmesini talep edebilirler:
+- **Nasıl Talep Edilir:** `yagiz.krts1@gmail.com` adresine kayıtlı Google e-posta adresiniz ile "Hesap Silme Talebi" konulu bir e-posta gönderebilirsiniz.
+- **Silinen Veriler:** Google kullanıcı kimliği, profil adı, profil resmi, liderlik tablosundaki skorlar ve oyun içi ilerleme verileri veritabanından kalıcı olarak silinir.
+- **İşlem Süresi:** Talep alındıktan sonra en geç 7 iş günü içinde tüm veriler silinir.
+
+## 6. İletişim
 Gizlilik politikası veya veri silme talepleriniz için:  
+**Geliştirici:** Yağız Karataş  
 **E-posta:** yagiz.krts1@gmail.com
