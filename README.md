@@ -31,4 +31,4 @@ Uygulama 13 yaşın altındaki çocuklardan bilerek kişisel veri toplamaz.
 
 ## 5. İletişim
 Gizlilik politikası veya veri silme talepleriniz için:  
-**E-posta:** destek.karatas@gmail.com
+**E-posta:** yagiz.krts1@gmail.com
